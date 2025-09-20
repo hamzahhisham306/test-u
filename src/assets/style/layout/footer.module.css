@@ -1,0 +1,329 @@
+.footer {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 22px;
+  margin-top: 40px !important;
+}
+
+.footerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.phoneFooter { 
+  direction: ltr !important; 
+}
+
+.logoWrap {
+  aspect-ratio: 180 / 98;
+  width: 140px;
+  max-width: 100%;
+  margin: 0 auto 20px auto;
+  display: block;
+}
+
+.logoImage {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.firstSection {
+  display: flex;
+  align-items: center !important;
+  flex-direction: column;
+  text-align: center;
+}
+
+.secondSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footerIcon {
+  padding: 15px 0;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.footerIcon a { 
+  cursor: pointer !important; 
+}
+
+.footerIcon svg {
+  font-size: 28px !important;
+  color: var(--white);
+  transition: opacity 0.3s ease;
+}
+
+.footerIcon svg:hover {
+  opacity: 0.8;
+}
+
+.iconSkeleton {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.25);
+  display: inline-block;
+}
+
+.footerNumber {
+  direction: ltr !important;
+  unicode-bidi: bidi-override !important;
+}
+
+.subscribeParagraph { 
+  margin: 0 0 20px 0;
+  text-align: center;
+}
+
+.subscribeParagraph p {
+  color: var(--white);
+  font-weight: 400;
+  min-height: 22px;
+  margin: 0;
+}
+
+.subscribeSlot {
+  width: 100%;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.copyRightDiv {
+  display: flex;
+  flex-direction: column;
+  align-items: center !important;
+  text-align: center !important;
+  margin-top: 30px;
+}
+
+.copyRightDiv p {
+  font-weight: 400;
+  color: var(--white);
+  text-align: center;
+  margin: 8px 0;
+}
+
+.linksDiv {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.linksDivMobile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.linksDiv a,
+.linksDivMobile a {
+  color: var(--white) !important;
+  margin: 6px 8px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.linksDiv a:hover,
+.linksDivMobile a:hover {
+  opacity: 0.8;
+}
+
+.firstLinksDiv,
+.secondLinksDiv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 8px 0;
+}
+
+.subscribed {
+  background-color: var(--tertiary-color) !important;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+}
+
+.subscribed i {
+  font-size: 18px;
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.mainSubscribe { 
+  margin-top: 20px;
+  width: 100%;
+  max-width: 320px;
+}
+
+.mainSubscribe input {
+  background: #d9d9d9;
+  border: 1px solid var(--black);
+  border-radius: 10px;
+  padding: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.subscribeBtn { 
+  padding-top: 12px; 
+  width: 100%; 
+}
+
+.subscribeBtn button {
+  background: var(--secondary2-color) !important;
+  border-radius: 10px;
+  padding: 12px;
+  color: var(--primary-button-font-color);
+  width: 100%;
+  border: none !important;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  transition: opacity 0.3s ease;
+}
+
+.subscribeBtn button:hover {
+  opacity: 0.9;
+}
+
+.copyRightParagraph { 
+  text-align: center;
+  margin-top: 15px !important;
+}
+
+@media (min-width: 576px) {
+  .logoWrap {
+    width: 160px;
+  }
+  
+  .footerIcon svg {
+    font-size: 30px !important;
+  }
+  
+  .linksDiv a,
+  .linksDivMobile a {
+    font-size: 15px;
+    margin: 8px 10px;
+  }
+  
+  .mainSubscribe {
+    max-width: 350px;
+  }
+}
+
+@media (min-width: 768px) {
+  .footer {
+    padding: 30px 22px;
+  }
+  
+  .logoWrap {
+    width: 170px;
+  }
+  
+  .footerGrid {
+    gap: 0;
+  }
+  
+  .copyRightDiv {
+    margin-top: 40px;
+  }
+  
+  .mainSubscribe {
+    max-width: 380px;
+  }
+}
+
+@media (min-width: 992px) {
+  .footerGrid {
+    grid-template-columns: 1fr 1fr;
+    align-items: flex-start;
+    gap: 40px;
+  }
+  
+  .firstSection {
+    text-align: left;
+    align-items: flex-start;
+  }
+  
+  .logoWrap {
+    margin: 0 0 25px 0;
+  }
+  
+  .footerIcon {
+    justify-content: flex-start;
+    padding: 15px 0;
+  }
+  
+  .subscribeParagraph {
+    text-align: left;
+  }
+  
+  .secondSection {
+    align-items: flex-end;
+  }
+  
+  .copyRightDiv {
+    text-align: right;
+    align-items: flex-end;
+    padding-top: 20px;
+  }
+  
+  .copyRightDiv p {
+    text-align: right;
+  }
+}
+
+@media (min-width: 1200px) {
+  .logoWrap {
+    width: 180px;
+  }
+  
+  .linksDivMobile {
+    display: none !important;
+  }
+  
+  .linksDiv {
+    display: flex;
+    padding-top: 25px;
+    align-items: flex-end;
+    text-align: right;
+  }
+  
+  .linksDiv a {
+    font-size: 16px;
+    margin: 8px 12px;
+  }
+  
+  .copyRightDiv {
+    padding-top: 30px;
+  }
+  
+  .footerIcon svg {
+    font-size: 32px !important;
+  }
+}
+

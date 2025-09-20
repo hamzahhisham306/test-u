@@ -1,0 +1,21 @@
+
+:root {
+    /* main color in arab georgia website  */
+    --primary-color: #153866;
+    --secondary-color : #c81c50;
+    --secondary2-color:#060a27;
+    --tertiary-color: #c81c50;
+    --box-color : white;
+    --sub-box-color :  rgba(247, 254, 255, 0.1);
+    --highlight-color: #565252;
+    --primary-button-font-color: white;
+    --black : black;
+    --white: white;
+    --danger-color: red;
+    --success-color : green;
+    --white-blue: #153866;
+    --light-beige : rgba(253, 202, 104, 0.2);
+    --nav-color: white;
+    --transparent-color : rgba(190,0,64 ,0.50);
+    --grey : #D9D9D9 ;
+    }

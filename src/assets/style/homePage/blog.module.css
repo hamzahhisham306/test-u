@@ -1,0 +1,233 @@
+/* Blog Container Component Styles */
+
+.mainDiv {
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 100%;
+  padding: 35px 0;
+  overflow: hidden;
+  animation: blurFadeIn 1s ease-in both !important;
+  animation-timeline: view() !important;
+  animation-range: entry !important;
+  -webkit-animation: blurFadeIn 1s ease-in both !important;
+}
+
+@layer components {
+  .mainDiv {
+    animation: 1s ease-in both !important;
+    animation-timeline: view() !important;
+    animation-range: entry !important;
+  }
+  
+  .mainDiv {
+    animation-name: blurFadeIn;
+  }
+}
+
+@keyframes blurFadeIn {
+  0% {
+    transform: scale(2.5);
+    opacity: 0;
+    filter: blur(5px);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+    filter: blur(0px);
+  }
+}
+
+.cardsRowCenter {
+  justify-content: center;
+  padding-top: 10px !important;
+  overflow: hidden;
+}
+
+.blogTitle {
+  position: relative;
+  font-weight: 900;
+  text-align: justify;
+  height: auto;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.blogTitle:hover {
+  border-bottom: 2px solid;
+  width: fit-content;
+}
+
+.blogTitleLink {
+  width: fit-content;
+  display: block;
+  margin-bottom: 30px;
+}
+
+.titleDiv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: justify;
+  padding-left: 60px;
+  margin-bottom: 20px;
+}
+
+.littleTitle {
+  padding: 0px 0 0;
+  color: var(--secondary-color);
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.mainTitle {
+  margin: 0 0 1rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  text-align: justify;
+}
+
+.customNextArrow i {
+  position: absolute;
+  top: 150px;
+  font-size: 25px;
+  cursor: pointer;
+  right: -19px;
+  z-index: 10;
+}
+
+.customPrevArrow i {
+  position: absolute;
+  top: 150px;
+  font-size: 25px;
+  cursor: pointer;
+  left: -19px;
+  z-index: 10;
+}
+
+/* Responsive Styles for Blog Container */
+@media (max-width: 992px) {
+  .blogContainer {
+    max-width: 990px !important;
+  }
+}
+
+@media (max-width: 690px) {
+  .blogTitleLink {
+    margin: 0 5% 20px 5%;
+  }
+  
+  .littleTitle {
+    font-size: 12px;
+  }
+  
+  .mainTitle {
+    margin: 0 0 0.5rem;
+    font-size: 21px;
+  }
+  
+  .cardsRowCenter {
+    padding-top: 10px !important;
+  }
+  
+  .mainDiv {
+    padding: 20px 0;
+  }
+  
+  .blogTitle {
+    position: relative;
+    font-size: 25px;
+    display: flex;
+    text-align: justify;
+    margin-bottom: 15px;
+  }
+  
+  .titleDiv {
+    padding-left: 20px;
+  }
+}
+
+@media (min-width: 690px) {
+  .mainDiv {
+    padding: 35px 0;
+  }
+  
+  .blogTitle {
+    position: relative;
+    display: flex;
+    text-align: justify;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .mainDiv {
+    display: none !important;
+  }
+  
+  .customPrevArrow i {
+    position: absolute;
+    top: 150px;
+    left: 0px;
+    cursor: pointer;
+  }
+
+  .customNextArrow i {
+    position: absolute;
+    top: 150px;
+    font-size: 25px;
+    cursor: pointer;
+    right: 0px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mainDiv {
+    display: none !important;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 900px) {
+  .mainTitle {
+    font-size: 28px;
+  }
+}
+
+@media (min-width: 500px) {
+  .customPrevArrow i {
+    position: absolute;
+    top: 150px;
+    font-size: 25px;
+    cursor: pointer;
+    left: 30px;
+  }
+
+  .customNextArrow i {
+    position: absolute;
+    top: 150px;
+    font-size: 25px;
+    cursor: pointer;
+    right: 30px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cardsRowCenterMobile {
+    display: none !important;
+  }
+  
+  .mainDivMobile {
+    display: none;
+  }
+}
+
+@media (max-width: 1023px) {
+  .cardsRowCenterDesktop {
+    display: none !important;
+  }
+}
+
+@media (max-width: 820px) {
+  .mainDiv {
+    display: none !important;
+  }
+}

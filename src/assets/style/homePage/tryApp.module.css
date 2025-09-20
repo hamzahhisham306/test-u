@@ -1,0 +1,444 @@
+.tryAppMainContainer {
+  width: 100%;
+  margin: auto;
+  padding-top: 2px;
+  min-height: 400px; 
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.imageLoading {
+  background-color: var(--secondary-bg-color, #f5f5f5);
+}
+
+.imageLoaded {
+  transition: background-image 0.3s ease-in-out;
+}
+
+.skeletonContainer {
+  width: 100%;
+  min-height: 400px;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.skeletonContent {
+  width: 100%;
+  max-width: 600px;
+}
+
+.rtl {
+  direction: rtl;
+}
+
+.ltr {
+  direction: ltr;
+}
+
+.skeletonTitle {
+  height: 60px;
+  width: 80%;
+  background: linear-gradient(90deg, #e0e0e0 25%, #f0f0f0 50%, #e0e0e0 75%);
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.skeletonParagraph {
+  margin-bottom: 40px;
+}
+
+.skeletonLine {
+  height: 20px;
+  background: linear-gradient(90deg, #e0e0e0 25%, #f0f0f0 50%, #e0e0e0 75%);
+  border-radius: 4px;
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.skeletonLineShort {
+  height: 20px;
+  background: linear-gradient(90deg, #e0e0e0 25%, #f0f0f0 50%, #e0e0e0 75%);
+  border-radius: 4px;
+  width: 70%;
+}
+
+.skeletonButtons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.skeletonButton {
+  height: 75px;
+  width: 180px;
+  background: linear-gradient(90deg, #e0e0e0 25%, #f0f0f0 50%, #e0e0e0 75%);
+  border-radius: 14px;
+}
+
+.animate {
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite linear;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.tryAppContainer, 
+.tryAppContainerAr {
+  width: 100%;
+  margin: auto;
+  min-height: 400px; 
+  padding: 40px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.tryAppSubDiv, 
+.tryAppSubDivAr {
+  margin: auto;
+  color: white;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.tryAppInfo {
+  padding: 40px 60px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.tryAppInfoTitle {
+  margin-bottom: 30px;
+}
+
+.tryAppInfoTitle h3 {
+  font-size: clamp(28px, 5vw, 50px); 
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.titleArTry {
+  text-align: right;
+}
+
+.tryAppParagraph {
+  font-size: clamp(16px, 3vw, 24px);
+  line-height: 1.6;
+  margin-bottom: 40px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.tryAppParagraph p {
+  margin: 0;
+  font-size: inherit;
+}
+
+.tryAppBtnDiv {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.BtnDiv {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.storeLink {
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.storeLink:hover {
+  transform: translateY(-2px);
+}
+
+.googlePlayContainer,
+.playStoreContainer {
+  background: var(--box-color, rgba(255,255,255,0.9));
+  padding: 15px 20px;
+  height: 75px;
+  min-width: 180px;
+  display: flex;
+  align-items: center;
+  color: var(--tertiary-color, #333);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.googlePlayContainer:hover,
+.playStoreContainer:hover {
+  color: var(--primary-color, #007bff);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.googlePlayDiv,
+.playStoreDiv {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.appIcon {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.googlePlayDiv p,
+.playStoreDiv p {
+  font-size: clamp(12px, 2vw, 16px);
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.3;
+  color: inherit;
+}
+
+.googleTryAr,
+.playStoreAr {
+  text-align: right;
+}
+
+.adContainer {
+  min-height: 100px; 
+  margin-top: 20px;
+}
+
+
+@media (min-width: 1200px) {
+  .tryAppInfo {
+    padding: 60px 80px;
+  }
+  
+  .tryAppInfoTitle h3 {
+    font-size: 50px;
+  }
+  
+  .tryAppParagraph {
+    font-size: 24px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .tryAppInfo {
+    padding: 40px 50px;
+  }
+  
+  .googlePlayContainer,
+  .playStoreContainer {
+    min-width: 160px;
+    height: 65px;
+    padding: 12px 16px;
+  }
+  
+  .appIcon {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 767px) {
+  .tryAppMainContainer {
+    margin-top: 20px;
+    border-radius: 8px;
+    min-height: 350px;
+  }
+  
+  .tryAppContainer,
+  .tryAppContainerAr {
+    flex-direction: column;
+    padding: 30px 0;
+    min-height: 350px;
+  }
+  
+  .tryAppInfo {
+    padding: 30px 20px;
+    text-align: center;
+  }
+  
+  .tryAppInfoTitle h3 {
+    font-size: 28px;
+  }
+  
+  .tryAppParagraph {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+  
+  .tryAppBtnDiv {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .BtnDiv {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+  
+  .googlePlayContainer,
+  .playStoreContainer {
+    width: 100%;
+    max-width: 280px;
+    height: 60px;
+    min-width: auto;
+  }
+  
+  .appIcon {
+    font-size: 24px;
+  }
+  
+  .googlePlayDiv p,
+  .playStoreDiv p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tryAppInfo {
+    padding: 20px 15px;
+  }
+  
+  .tryAppInfoTitle h3 {
+    font-size: 24px;
+  }
+  
+  .tryAppParagraph {
+    font-size: 14px;
+  }
+  
+  .googlePlayContainer,
+  .playStoreContainer {
+    height: 55px;
+    padding: 10px 15px;
+  }
+  
+  .appIcon {
+    font-size: 22px;
+  }
+  
+  .googlePlayDiv p,
+  .playStoreDiv p {
+    font-size: 12px;
+  }
+  
+  .skeletonContainer {
+    padding: 20px 15px;
+    min-height: 350px;
+  }
+  
+  .skeletonTitle {
+    height: 50px;
+  }
+  
+  .skeletonButtons {
+    flex-direction: column;
+  }
+  
+  .skeletonButton {
+    width: 100%;
+    height: 55px;
+  }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .tryAppMainContainer {
+    min-height: 300px;
+  }
+  
+  .tryAppContainer,
+  .tryAppContainerAr {
+    min-height: 300px;
+  }
+  
+  .tryAppInfo {
+    padding: 20px 30px;
+  }
+  
+  .tryAppInfoTitle h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  
+  .tryAppParagraph {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+  
+  .googlePlayContainer,
+  .playStoreContainer {
+    height: 50px;
+  }
+  
+  .BtnDiv {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.tryAppMainContainer {
+  will-change: background-image;
+}
+
+.googlePlayContainer,
+.playStoreContainer {
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate {
+    animation: none;
+  }
+  
+  .storeLink:hover,
+  .googlePlayContainer:hover,
+  .playStoreContainer:hover {
+    transform: none;
+  }
+  
+  .imageLoaded {
+    transition: none;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .skeletonContainer {
+    background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+  }
+  
+  .skeletonTitle,
+  .skeletonLine,
+  .skeletonLineShort,
+  .skeletonButton {
+    background: linear-gradient(90deg, #3a3a3a 25%, #4a4a4a 50%, #3a3a3a 75%);
+  }
+  
+  .imageLoading {
+    background-color: #2a2a2a;
+  }
+}

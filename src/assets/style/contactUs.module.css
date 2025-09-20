@@ -1,0 +1,174 @@
+.mainReachoutDiv {
+  padding: 50px;
+}
+
+.leftReachout {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center;
+  text-align: center;
+}
+
+.contactTitle {
+  margin: 0 0 20px 0;
+  text-align: center;
+}
+
+.leftImage {
+  height: 400px;
+  width: 70%;
+  max-width: 500px;
+  margin: 20px auto;
+  object-fit: cover;
+}
+
+.contactParagraph {
+  width: 88%;
+  max-width: 600px;
+  color: var(--primary-color);
+  font-size: 17px;
+  font-weight: 400;
+  text-align: justify;
+  padding-top: 30px;
+  margin: 0 auto;
+}
+
+.contactParagraph p {
+  color: var(--primary-color) !important;
+}
+
+.contactNum {
+  direction: ltr;
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  width: fit-content;
+}
+
+.formDiv {
+  background: transparent;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 13px;
+  margin-bottom: 39px;
+}
+
+.formControl {
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.formControl:focus-visible {
+  border: none;
+  color: var(--primary-color);
+}
+
+::placeholder {
+  color: var(--primary-color);
+  opacity: 1;
+}
+
+.icon {
+  color: var(--secondary-color);
+  font-size: 19px;
+}
+
+.formMessage textarea {
+  min-height: 200px;
+  padding: 10px;
+  border: 2px solid var(--primary-color);
+  outline: none !important;
+}
+
+.reachoutBtn {
+  background-color: var(--primary-color) !important;
+  color: white !important;
+  font-weight: bold !important;
+  font-size: 24px;
+}
+
+.reachoutBtn:hover {
+  background: var(--white) !important;
+  color: var(--primary-color) !important;
+  border: 3px solid var(--primary-color) !important;
+  font-weight: bold !important;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:focus {
+  transition: background-color 600000s 0s, color 600000s 0s;
+  border: none;
+}
+
+.contactValidation {
+  color: var(--danger-color);
+  height: fit-content;
+  margin-top: 10px;
+}
+
+@media (max-width: 1024px) {
+  .contactParagraph {
+    width: 90%;
+    font-size: 17px;
+  }
+  
+  .leftImage {
+    height: 300px;
+    width: 80%;
+  }
+}
+
+@media (max-width: 768px) {
+  .contactParagraph {
+    width: 95%;
+    font-size: 16px;
+    padding-top: 25px;
+  }
+  
+  .leftImage {
+    height: 250px;
+    width: 85%;
+  }
+  
+  .mainReachoutDiv {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .formControl {
+    width: 89% !important;
+  }
+  
+  .formDiv {
+    justify-content: flex-start;
+  }
+  
+  .leftImage {
+    height: 200px;
+    width: 90%;
+  }
+  
+  .contactParagraph {
+    width: 100%;
+    font-size: 15px;
+    padding-top: 20px;
+  }
+  
+  .mainReachoutDiv {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  .leftImage {
+    display: none;
+  }
+  
+  .contactTitle {
+    text-align: center !important;
+    margin: 0 auto 20px auto !important;
+  }
+}

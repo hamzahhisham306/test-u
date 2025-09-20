@@ -1,0 +1,157 @@
+/* Updated advBanner.module.css */
+
+.categoryContainer {
+  width: 100%;
+  object-fit: contain;
+  flex-direction: column;
+  margin: 0px 0 0;
+  padding: 0px !important;
+  display: flex;
+}
+
+.categoryContainerDiv {
+  width: 100%;
+  height: 450px;
+  position: relative; /* مهم لمنع التداخل */
+  overflow: hidden; /* مهم لمنع overflow */
+  display: block; /* تأكد من أن العنصر block level */
+}
+
+/* تطبيق الـ styles على الصورة مباشرة عند استخدام useWrapper=false */
+.categoryContainerDiv img,
+.categoryContainerDiv > img {
+  object-fit: cover;
+  width: 100% !important;
+  height: 450px !important;
+  display: block; /* منع margin collapse */
+  vertical-align: top; /* منع baseline issues */
+}
+
+/* إضافة clearfix للتأكد من عدم التداخل */
+.categoryContainerDiv::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.categoryContainer h1 {
+  color: var(--white);
+}
+
+.categoryContainer .categoryHeaderText {
+  color: var(--white);
+  position: absolute;
+  width: 10%;
+  text-align: center;
+}
+
+.conatiner {
+  --bs-gutter-x: 13.5rem;
+  --bs-gutter-y: 0;
+  width: 100%;
+  padding-right: calc(var(--bs-gutter-x) * .5);
+  padding-left: calc(var(--bs-gutter-x) * .5);
+  margin-right: auto;
+  margin-left: auto;
+  margin-bottom: 2rem; /* إضافة margin bottom لمنع التداخل */
+}
+
+.secondAdvImg img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+.secondAdvImg {
+  width: 454px;
+}
+
+/* Media Queries */
+@media screen and (max-width: 768px) {
+  .categoryContainerDiv {
+    height: 180px;
+  }
+  
+  .categoryContainerDiv img,
+  .categoryContainerDiv > img {
+    height: 180px !important;
+  }
+  
+  .categoryContainer {
+    margin: 34px 0 0 !important;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1200px) {
+  .categoryContainerDiv {
+    height: 285px;
+  }
+  
+  .categoryContainerDiv img,
+  .categoryContainerDiv > img {
+    height: 285px !important;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .categoryContainer {
+    width: 100%;
+    object-fit: contain;
+    flex-direction: column;
+    margin: 0px 0 0;
+    padding: 0px !important;
+    display: flex;
+  }
+
+  .categoryContainerDiv {
+    width: 100%;
+    height: 150px;
+  }
+  
+  .categoryContainerDiv img,
+  .categoryContainerDiv > img {
+    object-fit: cover;
+    width: 100% !important;
+    height: 150px !important;
+  }
+
+  .categoryContainer h1 {
+    color: var(--white);
+  }
+  
+  .categoryContainer .categoryHeaderText {
+    color: var(--white);
+    position: absolute;
+    width: 10%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 1024px) {
+  .conatiner {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+}
+
+/* إضافة styles للتأكد من عدم تأثير OptimizedImage wrapper */
+.optimized-image-no-wrapper {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Fix للـ LazyLoadImage إذا كانت تسبب مشاكل */
+.lazy-load-image-background {
+  display: block !important;
+}
+
+/* منع أي margin/padding إضافي من OptimizedImage */
+.categoryContainerDiv .lazy-load-image-background,
+.categoryContainerDiv .optimized-image-container {
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+}

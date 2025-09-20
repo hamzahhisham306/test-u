@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background: transparent;
+}
+
+body {
+    overflow-x: hidden !important;
+    font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-display: swap;
+    line-height: 1.5;
+}
+
+
+.mainSection {
+    min-height: 60vh;
+    contain: layout style;
+}
+
+img, video, iframe {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+img[loading="lazy"] {
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+img[loading="lazy"].loaded {
+    opacity: 1;
+}
+
+.skeleton {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.slick-track {
+    margin: 20px !important;
+    contain: layout;
+}
+
+.App {
+    text-align: center;
+}
+
+.App-logo {
+    height: 40vmin;
+    pointer-events: none;
+    will-change: transform;
+}
+
+.termsBtn {
+    color: var(--secondary-color) !important;
+    padding: 10px 20px;
+    background: var(--primary-color);
+    border-radius: 25px;
+    transform: translateZ(0);
+}
+
+.accordion-public-class .accordion-button p {
+    height: fit-content;
+}
+
+.accordion-public-class .accordion-button {
+    height: 23px;
+}
+
+.accordion-public-class .accordion-button::after {
+    background-image: var(--accordion-btn-icon);
+    margin: 10px;
+}
+
+.postSelectForm .css-b62m3t-container .css-13cymwt-control {
+    border: 1px solid var(--secondary-color);
+    padding: 5px;
+    margin-top: 6px;
+}
+
+.postSelectForm:hover .css-b62m3t-container .css-13cymwt-control {
+    border: 1px solid var(--secondary-color);
+    padding: 5px !important;
+    margin-top: 6px;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.route-transition {
+    animation: fadeIn 0.3s ease-out;
+    will-change: opacity, transform;
+}
+
+.route-transition-slide-in {
+    opacity: 0;
+    transform: scale(0.95);
+    transition: opacity 0.2s ease-out, transform 0.2s ease-out;
+    will-change: opacity, transform;
+}
+
+.route-transition-slide-in:not(.route-transition-slide-in-exit) {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.route-transition-slide-in-exit {
+    opacity: 0;
+    transform: scale(1.05);
+}
+
+.postSelectForm .css-b62m3t-container .css-13cymwt-control ::placeholder {
+    color: var(--primary-color);
+}
+
+.jobRentSelect .css-b62m3t-container .css-13cymwt-control {
+    border-radius: 10px;
+    border: 3px solid var(--secondary-color);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .App-logo {
+        animation: App-logo-spin infinite 20s linear;
+    }
+}
+
+.App-header {
+    background-color: #282c34;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: calc(10px + 2vmin);
+    color: white;
+    contain: layout style;
+}
+
+.App-link {
+    color: #61dafb;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+@keyframes App-logo-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.categoryHomePage .slick-list {
+    width: 95% !important;
+    margin: auto !important;
+}
+
+.slick-prev {
+    left: 20px;
+    z-index: 1;
+    font-size: 39px;
+    width: 25px;
+    transform: translateZ(0);
+}
+
+.slick-next {
+    right: 20px;
+    width: 25px;
+    transform: translateZ(0);
+}
+
+.fa-heart {
+    color: rgb(223 47 47) !important;
+}
+
+.slick-next:before, .slick-prev:before {
+    font-size: 39px;
+}
+
+.lazy-image-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.lazy-image-placeholder {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s ease;
+}
+
+.lazy-image-placeholder.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.layout-stable {
+    min-height: 50px;
+    position: relative;
+}
+
+.content-skeleton {
+    background: linear-gradient(90deg, #f0f0f0 0%, #e0e0e0 50%, #f0f0f0 100%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: 4px;
+}
+
+.text-skeleton {
+    height: 1em;
+    margin: 0.25em 0;
+}
+
+.image-skeleton {
+    aspect-ratio: 16/9;
+    width: 100%;
+}
+
+.button-skeleton {
+    height: 2.5em;
+    width: 8em;
+    border-radius: 20px;
+}
+
+.navbar-skeleton {
+    height: 70px;
+    width: 100%;
+}
+
+.footer-skeleton {
+    height: 200px;
+    width: 100%;
+}
+
+.critical-css {
+    contain: layout style paint;
+}
+
+@media (max-width: 460px) {
+    .slick-prev {
+        left: 4px;
+    }
+    
+    .slick-next {
+        right: 4px;
+    }
+
+    .slick-next:before, .slick-prev:before {
+        font-size: 25px;
+    }
+}
+
+@media (min-width: 1316px) {
+    .slick-prev {
+        left: 50px;
+    }
+    
+    .slick-next {
+        right: 50px;
+    }
+}
+
+@media (max-width: 500px) {
+    .mainSection {
+        min-height: 100% !important;
+    }
+}
+
+@supports (contain: layout) {
+    .layout-container {
+        contain: layout;
+    }
+}
+
+@supports (content-visibility: auto) {
+    .virtualize {
+        content-visibility: auto;
+        contain-intrinsic-size: 200px;
+    }
+}
+
+.performance-optimized {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    perspective: 1000;
+}
+
+.reduce-motion {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

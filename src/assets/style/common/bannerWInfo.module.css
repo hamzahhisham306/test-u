@@ -1,0 +1,315 @@
+.mainDiv {
+    width: 100%;
+    height: 750px;
+    overflow: hidden;
+    position: relative;
+    background: #000;
+}
+
+.heroContainer {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.hero {
+    width: 100%;
+    height: 750px;
+    object-fit: cover;
+    position: relative;
+    filter: brightness(0.4);
+    display: block;
+}
+
+.heroPlaceholder {
+    width: 100%;
+    height: 750px;
+    background: linear-gradient(45deg, #333 25%, #444 50%, #333 75%);
+    background-size: 200% 200%;
+    animation: shimmer 2s infinite;
+}
+
+.infoDiv {
+    position: absolute;
+    top: 250px;
+    left: 10%;
+    width: 85%;
+    min-height: 456px;
+}
+
+.squareContainer {
+    width: 100%;
+    height: 456px;
+    position: relative;
+}
+
+.square {
+    height: 456px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.squarePlaceholder {
+    width: 100%;
+    height: 456px;
+    background: linear-gradient(45deg, rgba(255,255,255,0.1) 25%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.1) 75%);
+    background-size: 200% 200%;
+    animation: shimmer 2s infinite;
+}
+
+.squareAr {
+    transform: scale(-1, 1);
+}
+
+.articleDiv {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 45px 100px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.mainTitle {
+    font-size: clamp(30px, 6vw, 60px);
+    color: var(--white);
+    margin: 0 0 20px 0;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.description {
+    text-align: justify;
+    font-size: clamp(16px, 2.5vw, 25px);
+    color: var(--white);
+    font-weight: 400;
+    overflow: hidden;
+    margin: 0 0 30px 0;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.description p {
+    margin: 0 0 15px 0;
+}
+
+.buttonContainer {
+    width: 100%;
+    display: flex;
+    margin-top: auto;
+}
+
+.btnLink {
+    height: 60px;
+    padding-top: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    text-decoration: none;
+}
+
+.btnLinkAr {
+    height: 60px;
+    padding-top: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    text-decoration: none;
+}
+
+.btnLink p,
+.btnLinkAr p {
+    margin: 0;
+    text-align: center;
+    font-size: 20px;
+    color: var(--white);
+}
+
+.skeletonHero {
+    width: 100%;
+    height: 750px;
+    background: linear-gradient(45deg, #333 25%, #444 50%, #333 75%);
+    background-size: 200% 200%;
+    animation: shimmer 2s infinite;
+}
+
+.skeletonSquare {
+    height: 456px;
+    background: linear-gradient(45deg, rgba(255,255,255,0.1) 25%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.1) 75%);
+    background-size: 200% 200%;
+    animation: shimmer 2s infinite;
+}
+
+.skeletonTitle {
+    height: 72px;
+    width: 80%;
+    background: linear-gradient(45deg, rgba(255,255,255,0.1) 25%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.1) 75%);
+    background-size: 200% 200%;
+    animation: shimmer 2s infinite;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.skeletonDescription {
+    margin-bottom: 30px;
+}
+
+.skeletonLine {
+    height: 20px;
+    width: 100%;
+    background: linear-gradient(45deg, rgba(255,255,255,0.1) 25%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.1) 75%);
+    background-size: 200% 200%;
+    animation: shimmer 2s infinite;
+    margin-bottom: 12px;
+    border-radius: 4px;
+}
+
+.skeletonLineShort {
+    height: 20px;
+    width: 70%;
+    background: linear-gradient(45deg, rgba(255,255,255,0.1) 25%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.1) 75%);
+    background-size: 200% 200%;
+    animation: shimmer 2s infinite;
+    border-radius: 4px;
+}
+
+.skeletonButton {
+    height: 60px;
+    width: 150px;
+    background: linear-gradient(45deg, rgba(255,255,255,0.1) 25%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.1) 75%);
+    background-size: 200% 200%;
+    animation: shimmer 2s infinite;
+    border-radius: 4px;
+    margin-top: auto;
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
+@media screen and (max-width: 1024px) {
+    .description {
+        font-size: 14px;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 8;
+        overflow: hidden;
+        height: auto;
+        text-align: justify;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .articleDiv {
+        padding: 20px;
+    }
+    
+    .infoDiv {
+        padding: 30px 15px;
+    }
+    
+    .description {
+        font-size: clamp(14px, 3vw, 16px);
+        max-height: 250px;
+    }
+    
+    .mainTitle {
+        font-size: clamp(20px, 6vw, 28px);
+        margin-bottom: 15px;
+    }
+    
+    .btnLink p, .btnLinkAr p {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .description {
+        font-size: 14px;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 8;
+        overflow: hidden;
+        height: auto;
+        
+        text-align: justify;
+    }
+    
+    .mainTitle {
+        text-align: center;
+        font-size: clamp(18px, 7vw, 24px);
+    }
+    
+    .infoDiv {
+        padding: 20px 10px;
+    }
+    
+    .articleDiv {
+        padding: 15px;
+    }
+    
+    .btnLink p, .btnLinkAr p {
+        font-size: 16px;
+    }
+    
+    .mainDiv {
+        min-height: 430px;
+    }
+    
+    .heroContainer {
+        height: 400px;
+    }
+    .squareContainer{
+        display: none;
+    }
+    .buttonContainer button{
+        margin: 10px auto;
+    }
+    /* .hero, .heroPlaceholder, .skeletonHero {
+        height: 400px;
+    } */
+}
+
+@media screen and (max-width: 320px) {
+    .description {
+        -webkit-line-clamp: 6;
+        max-height: 150px;
+    }
+    
+    .mainTitle {
+        font-size: 20px;
+    }
+    
+    .btnLink p, .btnLinkAr p {
+        font-size: 14px;
+    }
+}
+
+@media screen and (min-width: 1400px) {
+    .articleDiv {
+        padding: 60px 120px;
+    }
+}
+
+@media screen and (max-width: 1312px) {
+    .btnLink, .btnLinkAr {
+        left: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .shimmer,
+    .skeletonHero,
+    .skeletonSquare,
+    .skeletonTitle,
+    .skeletonLine,
+    .skeletonLineShort,
+    .skeletonButton {
+        animation: none;
+    }
+}

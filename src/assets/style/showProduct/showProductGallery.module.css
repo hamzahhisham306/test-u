@@ -1,0 +1,88 @@
+.mainGalleryDiv{
+    /*border: 1px solid var(--tertiary-color);
+    */padding: 10px;
+
+}
+.productGallery{
+    transition: scale 450ms ease opacity 450ms linear;
+    -webkit-transition: scale 450ms ease opacity 450ms linear;
+    -moz-transition: scale 450ms ease opacity 450ms linear;
+    -ms-transition: scale 450ms ease opacity 450ms linear;
+    -o-transition: scale 450ms ease opacity 450ms linear;
+}
+.subGalleryDiv:has(img:hover) img:not(:hover){
+    scale:.8;
+    opacity: .7;
+}
+.subGalleryDiv{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.subGalleryDiv img{
+    height: 78px;
+    margin: 11px;
+    width: 96px;
+    object-fit: cover;
+}
+.mainGalleryDiv{
+    text-align: center;
+}
+.mainImageDiv img{ 
+    height: 353px;
+    margin: auto;
+    width: 467px !important;
+
+border: 1px solid var(--tertiary-color);
+box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+
+}
+
+
+.customNextArrow i {
+    position: absolute;
+    top: 175px;
+    font-size: 25px;
+    cursor: pointer;
+    right: 10px;
+    z-index: 22;
+  
+  }
+  .customPrevArrow i {
+    position: absolute;
+    top: 175px;
+    font-size: 25px;
+    cursor: pointer;
+    left: 10px;
+    z-index: 22;
+  }
+  
+
+
+@media (max-width: 480px) {
+    .subGalleryDiv img{
+        height: 54px;
+        margin: 6px;
+        width: 53px;
+    
+    }
+    .mainImageDiv img{
+        height: 287px;
+        width: 100% !important;
+        margin-left: -20px;
+    }
+    .customPrevArrow,
+    .customNextArrow{
+      color:var(--white)
+    }
+
+}
+
+@media (min-width: 380px ) and (max-width: 480px) {
+    .subGalleryDiv img{
+        height: 64px;
+        margin: 6px;
+        width: 62px;
+    
+    }
+}
